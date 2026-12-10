@@ -9,3 +9,8 @@
 12. ![alt text](<screenshots/Снимок экрана 2026-12-04 002214.png>)
 15. ![alt text](<screenshots/Снимок экрана 2026-12-04 002928.png>) ![alt text](<screenshots/Снимок экрана 2026-12-04 003042.png>)
 17. ![alt text](<screenshots/Снимок экрана 2026-12-04 003344.png>)
+
+Ветки
+1. ![alt text](<screenshots/Снимок экрана 2026-12-11 054713.png>)
+2. ![alt text](<screenshots/Снимок экрана 2026-12-11 054856.png>)
+3. ![alt text](<screenshots/Снимок экрана 2026-12-11 054956.png>)
