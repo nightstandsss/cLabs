@@ -22,7 +22,7 @@
 17. ![alt text](<screenshots/Снимок экрана 2026-12-11 060434.png>)
 
 
-На оценку 4
+На оценку 4         
 4. ![alt text](<screenshots/Снимок экрана 2026-12-11 063205.png>)
 7. ![alt text](<screenshots/Снимок экрана 2026-12-11 063342.png>)
 10. ![alt text](<screenshots/Снимок экрана 2026-12-11 063503.png>)
@@ -34,3 +34,6 @@
 19. ![alt text](<screenshots/Снимок экрана 2026-12-11 063949.png>)
 21. ![alt text](<screenshots/Снимок экрана 2026-12-11 064019.png>)
 22. ![alt text](<screenshots/Снимок экрана 2026-12-11 064030.png>)
+
+Ветки и ff-merge
+
