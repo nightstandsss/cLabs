@@ -11,3 +11,8 @@ void bubble_sort(int size, int arr[size]) {
 }
 //luboi tekst
 //vtoroi komentarii
+int main(){
+    int a[] = {4, 0};
+    bubble_sort(3, a);
+    return 0;
+}
