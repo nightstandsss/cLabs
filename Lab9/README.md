@@ -1,0 +1,11 @@
+# cLabs
+
+1. ![alt text](screenshots/image.png)
+2. ![alt text](<screenshots/Снимок экрана 2026-12-04 000931.png>)
+4. ![alt text](<screenshots/Снимок экрана 2026-12-04 001258.png>) 
+6. ![alt text](<screenshots/Снимок экрана 2026-12-04 001704.png>) 
+8. ![alt text](<screenshots/Снимок экрана 2026-12-04 001847.png>) 
+10. ![alt text](<screenshots/Снимок экрана 2026-12-04 002115.png>)
+12. ![alt text](<screenshots/Снимок экрана 2026-12-04 002214.png>)
+15. ![alt text](<screenshots/Снимок экрана 2026-12-04 002928.png>) ![alt text](<screenshots/Снимок экрана 2026-12-04 003042.png>)
+17. ![alt text](<screenshots/Снимок экрана 2026-12-04 003344.png>)
